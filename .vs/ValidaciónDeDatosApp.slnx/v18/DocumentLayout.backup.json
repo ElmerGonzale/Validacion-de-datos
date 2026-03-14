@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elmer\\OneDrive\\Escritorio\\Universidad\\6to Semestre\\Lenguajes y Automatas\\Validaci\u00F3nDeDatosApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D760AC61-92BD-CD7B-1232-A122161563AC}|Validaci\u00F3nDeDatosApp\\Validaci\u00F3nDeDatosApp.csproj|c:\\users\\elmer\\onedrive\\escritorio\\universidad\\6to semestre\\lenguajes y automatas\\validaci\u00F3ndedatosapp\\validaci\u00F3ndedatosapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D760AC61-92BD-CD7B-1232-A122161563AC}|Validaci\u00F3nDeDatosApp\\Validaci\u00F3nDeDatosApp.csproj|solutionrelative:validaci\u00F3ndedatosapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elmer\\OneDrive\\Escritorio\\Universidad\\6to Semestre\\Lenguajes y Automatas\\Validaci\u00F3nDeDatosApp\\Validaci\u00F3nDeDatosApp\\Program.cs",
+              "RelativeDocumentMoniker": "Validaci\u00F3nDeDatosApp\\Program.cs",
+              "ToolTip": "C:\\Users\\elmer\\OneDrive\\Escritorio\\Universidad\\6to Semestre\\Lenguajes y Automatas\\Validaci\u00F3nDeDatosApp\\Validaci\u00F3nDeDatosApp\\Program.cs",
+              "RelativeToolTip": "Validaci\u00F3nDeDatosApp\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:40:55.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
